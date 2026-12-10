@@ -1,0 +1,28 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Carpetas de compilación
+[Bb]in/
+[Oo]bj/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Configuración local y secretos
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Imágenes de actores
+PeliculasAPI/wwwroot/actores/
+
+# Imágenes de peliculas
+PeliculasAPI/wwwroot/peliculas/
